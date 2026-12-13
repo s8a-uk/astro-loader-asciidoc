@@ -53,13 +53,7 @@ function article(rng: Rng, path: string, version: number): string {
 }
 
 type OpKind =
-  | 'article'
-  | 'deleteArticle'
-  | 'partial'
-  | 'deletePartial'
-  | 'image'
-  | 'deleteImage'
-  | 'restart';
+  'article' | 'deleteArticle' | 'partial' | 'deletePartial' | 'image' | 'deleteImage' | 'restart';
 
 interface Scenario {
   name: string;
