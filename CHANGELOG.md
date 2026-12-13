@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 While the version is 0.x, minor versions may contain breaking changes.
 
+## [0.1.1] - 2026-12-13
+
+### Changed
+
+- Tested with astro 7.5.1, shiki 4.6.1 and @asciidoctor/core 4.3.0. The published code and the supported version ranges are unchanged.
+
 ## [0.1.0] - 2026-11-24
 
 ### Added
@@ -22,4 +28,5 @@ While the version is 0.x, minor versions may contain breaking changes.
 - Incremental updates in `astro dev` and cached builds, tracking included files (also inside table cells) and images.
 - Asciidoctor warnings and errors forwarded to the Astro logger with file and line.
 
+[0.1.1]: https://github.com/s8a-uk/astro-loader-asciidoc/releases/tag/v0.1.1
 [0.1.0]: https://github.com/s8a-uk/astro-loader-asciidoc/releases/tag/v0.1.0
