@@ -1,6 +1,6 @@
 {
   "name": "@s8a-uk/astro-loader-asciidoc",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "AsciiDoc content loader for Astro 7, powered by Asciidoctor.js",
   "license": "MIT",
   "author": "s8a-uk",
